@@ -3,9 +3,16 @@ Based on [www.alfonsomartone.itb.it/moisxc.html](www.alfonsomartone.itb.it/moisx
 
 ![http://www.alfonsomartone.itb.it/peovjb.jpg](http://www.alfonsomartone.itb.it/peovjb.jpg)
 
-  Use *a* as 10.1k
+We have `c/x = (a+b)/b`
+  `c = voltage (v)`
+  `x = final voltage (v)`
+  `a = resistance (KΩ)`
+  `b = resistance (KΩ)`
 
-  Use *b* as (9.82+9.74)
+##### Supposing we want to reach 3.3v from 5v(USB) and we have a 10kΩ resistor.
 
-  `5/(10.1+9.74+9.82)*(9.82+9.74) = 3.297V`
+So, `c = 5`, `x = 3.3`, and `a = 10`;
 
+Using `c/x = (a+b)/b` , we have `5/3.3 = (a+10)/10` => `1.5151 = (a+10)/10` => `15.1 = 10a`
+
+then, `a = 5.1kΩ`;
