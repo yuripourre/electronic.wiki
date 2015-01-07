@@ -13,6 +13,15 @@ We have `c/x = (a+b)/b`
 
 So, `c = 5`, `x = 3.3`, and `a = 10`;
 
-Using `c/x = (a+b)/b` , we have `5/3.3 = (a+10)/10` => `1.5151 = (a+10)/10` => `15.1 = 10a`
+Using `c/x = (a+b)/b` , we have:
+```
+ 5/3.3 = (a+10)/10   =>
+ 1.5151 = (a+10)/10` =>
+ 15.1 = 10a          =>
 
-then, `a = 5.1kΩ`;
+ a = 5.1kΩ 
+```
+
+With two resistors one with 10kΩ and another with 5.1kΩ we can reach 3.3v from 5v.
+
+
