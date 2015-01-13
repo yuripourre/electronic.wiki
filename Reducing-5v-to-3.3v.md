@@ -1,3 +1,4 @@
+Using a [voltage divider](http://en.wikipedia.org/wiki/Voltage_divider) to reach 3.3v from 5v.
 
 Based on [www.alfonsomartone.itb.it/moisxc.html](www.alfonsomartone.itb.it/moisxc.html):
 
