@@ -1,5 +1,7 @@
 Using a [voltage divider](http://en.wikipedia.org/wiki/Voltage_divider) to reach 3.3v from 5v.
 
+It's easy to make but not so stable (voltage may drop depends on consumption).
+
 Based on [www.alfonsomartone.itb.it/moisxc.html](www.alfonsomartone.itb.it/moisxc.html):
 
 ![http://www.alfonsomartone.itb.it/peovjb.jpg](http://www.alfonsomartone.itb.it/peovjb.jpg)
